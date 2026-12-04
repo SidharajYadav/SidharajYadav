@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sidharajyadav.github.io/"><img src="./assets/btn-portfolio.svg" height="48" alt="Portfolio" /></a>
+  <a href="https://sidharajyadav.github.io/SiddharajPortfolio.github.io/"><img src="./assets/btn-portfolio.svg" height="48" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/siddharaj-yadav-82a09621b/"><img src="./assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>
   <a href="mailto:yadavsiddharaj@gmail.com"><img src="./assets/btn-email.svg" height="48" alt="Email" /></a>
   <a href="./resume.pdf"><img src="./assets/btn-resume.svg" height="48" alt="Resume" /></a>
