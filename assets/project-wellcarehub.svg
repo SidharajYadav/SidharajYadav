@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="260" viewBox="0 0 590 260" role="img" aria-label="WellCareHub: healthcare management system">
+<title>WellCareHub: healthcare management system</title>
+<defs>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#8b5cf6"/><stop offset=".5" stop-color="#ec4899"/><stop offset="1" stop-color="#22d3ee"/>
+</linearGradient>
+<linearGradient id="brandMove" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+  <stop offset="0" stop-color="#8b5cf6"/><stop offset=".33" stop-color="#ec4899"/><stop offset=".66" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;0 0" dur="5s" repeatCount="indefinite"/>
+</linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="10"/>
+</filter><radialGradient id="pg"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".35"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient></defs>
+<style>
+.sans{font-family:'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cursor{animation:blink 1s step-end infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+<rect x="2" y="2" width="586" height="256" rx="22" fill="#0d0a22"/>
+<circle cx="530" cy="40" r="130" fill="url(#pg)"><animate attributeName="r" values="110;150;110" dur="6s" repeatCount="indefinite"/></circle>
+<rect x="2" y="2" width="586" height="256" rx="22" fill="none" stroke="#2a2352"/>
+<rect x="2" y="2" width="586" height="256" rx="22" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="160 1620">
+  <animate attributeName="stroke-dashoffset" values="0;-1780" dur="5s" repeatCount="indefinite"/></rect>
+<text x="28" y="60" class="sans" font-size="26">🏥</text>
+<text x="66" y="60" class="sans" font-size="24" font-weight="800" fill="#f4f2ff">WellCareHub</text>
+<text x="560" y="60" text-anchor="end" class="sans" font-size="22" fill="#8b5cf6">↗</text>
+<text x="28" y="90" class="mono" font-size="13.5" fill="#8b5cf6">healthcare management system</text>
+<text x="28" y="128" class="sans" font-size="15" fill="#b4b0d8">Patient registration and appointment booking</text><text x="28" y="151" class="sans" font-size="15" fill="#b4b0d8">with real-time SMS notifications — server-</text><text x="28" y="174" class="sans" font-size="15" fill="#b4b0d8">rendered and type-safe end to end.</text>
+<rect x="28" y="206" width="78.6" height="27" rx="13.5" fill="#8b5cf6" fill-opacity=".14" stroke="#8b5cf6" stroke-opacity=".55"/><text x="67.3" y="224" text-anchor="middle" class="mono" font-size="12.5" fill="#8b5cf6">Next.js</text><rect x="114.6" y="206" width="102.0" height="27" rx="13.5" fill="#8b5cf6" fill-opacity=".14" stroke="#8b5cf6" stroke-opacity=".55"/><text x="165.6" y="224" text-anchor="middle" class="mono" font-size="12.5" fill="#8b5cf6">TypeScript</text><rect x="224.6" y="206" width="86.4" height="27" rx="13.5" fill="#8b5cf6" fill-opacity=".14" stroke="#8b5cf6" stroke-opacity=".55"/><text x="267.8" y="224" text-anchor="middle" class="mono" font-size="12.5" fill="#8b5cf6">Tailwind</text><rect x="319.0" y="206" width="86.4" height="27" rx="13.5" fill="#8b5cf6" fill-opacity=".14" stroke="#8b5cf6" stroke-opacity=".55"/><text x="362.2" y="224" text-anchor="middle" class="mono" font-size="12.5" fill="#8b5cf6">Appwrite</text>
+</svg>

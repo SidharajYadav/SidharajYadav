@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="776" viewBox="0 0 1200 776" role="img" aria-label="Experience timeline: DViO Digital, Feedbank.ai, B.E. Computer Engineering">
+<title>Experience timeline: DViO Digital, Feedbank.ai, B.E. Computer Engineering</title>
+<defs>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#8b5cf6"/><stop offset=".5" stop-color="#ec4899"/><stop offset="1" stop-color="#22d3ee"/>
+</linearGradient>
+<linearGradient id="brandMove" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+  <stop offset="0" stop-color="#8b5cf6"/><stop offset=".33" stop-color="#ec4899"/><stop offset=".66" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;0 0" dur="5s" repeatCount="indefinite"/>
+</linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="10"/>
+</filter><linearGradient id="railG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".5" stop-color="#ec4899"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<style>
+.sans{font-family:'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cursor{animation:blink 1s step-end infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<line x1="50" y1="64" x2="50" y2="736" stroke="#2a2352" stroke-width="2"/><line x1="50" y1="64" x2="50" y2="736" stroke="url(#railG)" stroke-width="2.5" stroke-dasharray="696" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="696;0" dur="2.5s" fill="freeze"/></line><circle cx="50" r="4" fill="#f4f2ff" filter="url(#glow)"><animate attributeName="cy" values="64;736" dur="5s" repeatCount="indefinite"/></circle>
+<g>
+  <circle cx="50" cy="64" r="18" fill="#8b5cf6" fill-opacity=".15"><animate attributeName="r" values="12;22;12" dur="2.4s" begin="0.0s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values=".35;0;.35" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+  <circle cx="50" cy="64" r="9" fill="#05030f" stroke="#8b5cf6" stroke-width="3"/>
+  <circle cx="50" cy="64" r="3.5" fill="#8b5cf6"/>
+  <rect x="96" y="21" width="1102" height="280" rx="20" fill="#0d0a22" stroke="#2a2352"/>
+  <rect x="96" y="21" width="4" height="280" rx="2" fill="#8b5cf6"/>
+  <text x="126" y="66" class="sans" font-size="23" font-weight="800" fill="#f4f2ff">Full Stack Developer</text>
+  <text x="126" y="95" class="sans" font-size="16" font-weight="600" fill="#8b5cf6">DViO Digital Pvt. Ltd<tspan fill="#7a76a3" font-weight="400">  ·  Baner, Pune</tspan></text>
+  <text x="1164" y="100" text-anchor="end" class="mono" font-size="13.5" fill="#b4b0d8">Jun 2025 — May 2026</text>
+  <rect x="1106" y="46" width="58" height="26" rx="13" fill="#8b5cf6" fill-opacity=".14" stroke="#8b5cf6" stroke-opacity=".6"/><text x="1135.0" y="64" text-anchor="middle" class="mono" font-size="12.5" fill="#8b5cf6">MERN</text><rect x="1016" y="46" width="82" height="26" rx="13" fill="#8b5cf6" fill-opacity=".14" stroke="#8b5cf6" stroke-opacity=".6"/><text x="1057.0" y="64" text-anchor="middle" class="mono" font-size="12.5" fill="#8b5cf6">Shopify</text><rect x="958" y="46" width="50" height="26" rx="13" fill="#8b5cf6" fill-opacity=".14" stroke="#8b5cf6" stroke-opacity=".6"/><text x="983.0" y="64" text-anchor="middle" class="mono" font-size="12.5" fill="#8b5cf6">n8n</text><rect x="852" y="46" width="98" height="26" rx="13" fill="#8b5cf6" fill-opacity=".14" stroke="#8b5cf6" stroke-opacity=".6"/><text x="901.0" y="64" text-anchor="middle" class="mono" font-size="12.5" fill="#8b5cf6">AI Agents</text>
+  <line x1="126" y1="112" x2="1164" y2="112" stroke="#2a2352"/>
+  <text x="126" y="138" class="sans" font-size="15.5" fill="#f4f2ff" fill-opacity=".92"><tspan fill="#8b5cf6">▹</tspan><tspan dx="10">Owned end-to-end MERN + Shopify e-commerce builds — 5+ production client solutions</tspan></text><text x="126" y="165" class="sans" font-size="15.5" fill="#f4f2ff" fill-opacity=".92"><tspan fill="#8b5cf6">▹</tspan><tspan dx="10">Led Shopify for artis.in &amp; supergeneral.com: custom themes, headless CMS, fast storefronts</tspan></text><text x="126" y="192" class="sans" font-size="15.5" fill="#f4f2ff" fill-opacity=".92"><tspan fill="#8b5cf6">▹</tspan><tspan dx="10">Drove frontend ↔ backend architecture decisions, cutting future effort by 25–30%</tspan></text><text x="126" y="219" class="sans" font-size="15.5" fill="#f4f2ff" fill-opacity=".92"><tspan fill="#8b5cf6">▹</tspan><tspan dx="10">Reviewed PRs &amp; enforced standards — 20% fewer production issues</tspan></text><text x="126" y="246" class="sans" font-size="15.5" fill="#f4f2ff" fill-opacity=".92"><tspan fill="#8b5cf6">▹</tspan><tspan dx="10">Mentored 2–3 junior developers — 30% faster onboarding</tspan></text><text x="126" y="273" class="sans" font-size="15.5" fill="#f4f2ff" fill-opacity=".92"><tspan fill="#8b5cf6">▹</tspan><tspan dx="10">Built AI agents and n8n automations — 30–35% less manual operational work</tspan></text>
+</g>
+<g>
+  <circle cx="50" cy="370" r="18" fill="#ec4899" fill-opacity=".15"><animate attributeName="r" values="12;22;12" dur="2.4s" begin="0.5s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values=".35;0;.35" dur="2.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="50" cy="370" r="9" fill="#05030f" stroke="#ec4899" stroke-width="3"/>
+  <circle cx="50" cy="370" r="3.5" fill="#ec4899"/>
+  <rect x="96" y="327" width="1102" height="226" rx="20" fill="#0d0a22" stroke="#2a2352"/>
+  <rect x="96" y="327" width="4" height="226" rx="2" fill="#ec4899"/>
+  <text x="126" y="372" class="sans" font-size="23" font-weight="800" fill="#f4f2ff">Software Developer</text>
+  <text x="126" y="401" class="sans" font-size="16" font-weight="600" fill="#ec4899">Feedbank.ai<tspan fill="#7a76a3" font-weight="400">  ·  Remote, India</tspan></text>
+  <text x="1164" y="406" text-anchor="end" class="mono" font-size="13.5" fill="#b4b0d8">Jan 2023 — May 2025</text>
+  <rect x="1098" y="352" width="66" height="26" rx="13" fill="#ec4899" fill-opacity=".14" stroke="#ec4899" stroke-opacity=".6"/><text x="1131.0" y="370" text-anchor="middle" class="mono" font-size="12.5" fill="#ec4899">React</text><rect x="1008" y="352" width="82" height="26" rx="13" fill="#ec4899" fill-opacity=".14" stroke="#ec4899" stroke-opacity=".6"/><text x="1049.0" y="370" text-anchor="middle" class="mono" font-size="12.5" fill="#ec4899">Node.js</text><rect x="918" y="352" width="82" height="26" rx="13" fill="#ec4899" fill-opacity=".14" stroke="#ec4899" stroke-opacity=".6"/><text x="959.0" y="370" text-anchor="middle" class="mono" font-size="12.5" fill="#ec4899">Express</text><rect x="828" y="352" width="82" height="26" rx="13" fill="#ec4899" fill-opacity=".14" stroke="#ec4899" stroke-opacity=".6"/><text x="869.0" y="370" text-anchor="middle" class="mono" font-size="12.5" fill="#ec4899">Cypress</text>
+  <line x1="126" y1="418" x2="1164" y2="418" stroke="#2a2352"/>
+  <text x="126" y="444" class="sans" font-size="15.5" fill="#f4f2ff" fill-opacity=".92"><tspan fill="#ec4899">▹</tspan><tspan dx="10">Built scalable, reusable React UI components — +30% performance and reuse</tspan></text><text x="126" y="471" class="sans" font-size="15.5" fill="#f4f2ff" fill-opacity=".92"><tspan fill="#ec4899">▹</tspan><tspan dx="10">Ran agile sprints end to end: planning, stand-ups, retros, backlog in Jira</tspan></text><text x="126" y="498" class="sans" font-size="15.5" fill="#f4f2ff" fill-opacity=".92"><tspan fill="#ec4899">▹</tspan><tspan dx="10">Co-designed REST APIs with Node.js + Express and wrote the system docs</tspan></text><text x="126" y="525" class="sans" font-size="15.5" fill="#f4f2ff" fill-opacity=".92"><tspan fill="#ec4899">▹</tspan><tspan dx="10">Added Cypress automation and CI/CD support — 10% faster deployments</tspan></text>
+</g>
+<g>
+  <circle cx="50" cy="622" r="18" fill="#22d3ee" fill-opacity=".15"><animate attributeName="r" values="12;22;12" dur="2.4s" begin="1.0s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values=".35;0;.35" dur="2.4s" begin="1.0s" repeatCount="indefinite"/></circle>
+  <circle cx="50" cy="622" r="9" fill="#05030f" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="50" cy="622" r="3.5" fill="#22d3ee"/>
+  <rect x="96" y="579" width="1102" height="172" rx="20" fill="#0d0a22" stroke="#2a2352"/>
+  <rect x="96" y="579" width="4" height="172" rx="2" fill="#22d3ee"/>
+  <text x="126" y="624" class="sans" font-size="23" font-weight="800" fill="#f4f2ff">B.E. Computer Engineering</text>
+  <text x="126" y="653" class="sans" font-size="16" font-weight="600" fill="#22d3ee">Dr. D. Y. Patil College of Engineering &amp; Innovation<tspan fill="#7a76a3" font-weight="400">  ·  Pune University</tspan></text>
+  <text x="1164" y="658" text-anchor="end" class="mono" font-size="13.5" fill="#b4b0d8">Aug 2019 — Jun 2023</text>
+  <rect x="1074" y="604" width="90" height="26" rx="13" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".6"/><text x="1119.0" y="622" text-anchor="middle" class="mono" font-size="12.5" fill="#22d3ee">CGPA 8.3</text>
+  <line x1="126" y1="670" x2="1164" y2="670" stroke="#2a2352"/>
+  <text x="126" y="696" class="sans" font-size="15.5" fill="#f4f2ff" fill-opacity=".92"><tspan fill="#22d3ee">▹</tspan><tspan dx="10">Published papers on weather-station systems; presented at conferences for the department</tspan></text><text x="126" y="723" class="sans" font-size="15.5" fill="#f4f2ff" fill-opacity=".92"><tspan fill="#22d3ee">▹</tspan><tspan dx="10">Student Council coordinator</tspan></text>
+</g>
+</svg>
