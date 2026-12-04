@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sidharajyadav.github.io/SiddharajPortfolio.github.io/"><img src="./assets/btn-portfolio.svg" height="48" alt="Portfolio" /></a>
+  <a href="https://sidharajyadav.github.io/"><img src="./assets/btn-portfolio.svg" height="48" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/siddharaj-yadav-82a09621b/"><img src="./assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>
   <a href="mailto:yadavsiddharaj@gmail.com"><img src="./assets/btn-email.svg" height="48" alt="Email" /></a>
   <a href="./resume.pdf"><img src="./assets/btn-resume.svg" height="48" alt="Resume" /></a>
@@ -18,24 +18,26 @@
 <br/>
 
 <img src="./assets/title-about.svg" width="100%" alt="01 / whoami" />
-<p align="center"><img src="./assets/neofetch.svg" width="100%" alt="Full Stack Engineer · B.E. Computer Engineering (CGPA 8.3) · 3+ years in production · Pune, India · MERN, Next.js, Django, GraphQL · Shopify, WordPress · AI agents, n8n · AWS, Docker · open to Senior Full Stack / AI roles" /></p>
+<p align="center"><img src="./assets/neofetch.svg" width="100%" alt="Full Stack Engineer at Aptino (client: Intuit) · B.E. Computer Engineering (CGPA 8.3) · 3+ years in production · Pune, India · MERN, Next.js, Django, GraphQL · Playwright, Cypress · LangChain, LangGraph, AI agents, n8n · AWS, Kubernetes, Docker" /></p>
 
 <img src="./assets/title-impact.svg" width="100%" alt="02 / Impact" />
 <p align="center"><img src="./assets/impact.svg" width="100%" alt="5+ client solutions shipped · 35% less manual work · 30% dev effort saved · 20% fewer production issues · 30% faster onboarding" /></p>
 
 <img src="./assets/title-stack.svg" width="100%" alt="03 / Tech Stack" />
 <p align="center"><img src="./assets/stack-orbit.svg" width="100%" alt="Tech stack orbit" /></p>
-<p align="center"><img src="./assets/stack-grid.svg" width="100%" alt="JavaScript, TypeScript, Python, HTML, CSS, React, Next.js, Tailwind, Figma, Node.js, Express, GraphQL, Django, Appwrite, MySQL, PostgreSQL, MongoDB, DynamoDB, AWS, Docker, GitHub Actions, Git, GitHub, Shopify, WordPress, n8n, AI agents, Jira, Notion, Cypress, Postman" /></p>
+<p align="center"><img src="./assets/stack-grid.svg" width="100%" alt="JavaScript, TypeScript, Python, HTML, CSS, React, Next.js, Tailwind, Figma, Node.js, Express, GraphQL, Django, Appwrite, MySQL, PostgreSQL, MongoDB, DynamoDB, AWS, Kubernetes, Docker, GitHub Actions, Git, LangChain, LangGraph, n8n, AI agents, Shopify, WordPress, GitHub, Playwright, Cypress, Postman, Jira, Notion" /></p>
 
 <img src="./assets/title-experience.svg" width="100%" alt="04 / Experience" />
-<p align="center"><img src="./assets/experience.svg" width="100%" alt="Full Stack Developer at DViO Digital (Jun 2025 – May 2026) · Software Developer at Feedbank.ai (Jan 2023 – May 2025) · B.E. Computer Engineering, Pune University (2019 – 2023)" /></p>
+<p align="center"><img src="./assets/experience.svg" width="100%" alt="Full Stack Engineer at Aptino, Inc. for client Intuit (Apr 2026 – Present) · Full Stack Developer at DViO Digital (Jun 2025 – May 2026) · Software Developer at Feedbank.ai (Jan 2023 – May 2025) · B.E. Computer Engineering, Pune University (2019 – 2023)" /></p>
 
 <img src="./assets/title-projects.svg" width="100%" alt="05 / Featured Work" />
 <p align="center">
-  <a href="https://sidharajyadav.github.io/"><img src="./assets/project-wellcarehub.svg" width="49%" alt="WellCareHub" /></a>
-  <a href="https://sidharajyadav.github.io/"><img src="./assets/project-ai-automation.svg" width="49%" alt="AI Agent Automation" /></a>
-  <a href="https://artis.in"><img src="./assets/project-shopify.svg" width="49%" alt="Shopify Storefronts" /></a>
-  <a href="https://sidharajyadav.github.io/"><img src="./assets/project-portfolio.svg" width="49%" alt="Developer Portfolio" /></a>
+  <a href="https://sidharajyadav.github.io/"><img src="./assets/project-rag-chatbot.svg" width="49%" alt="RAG Chatbot: answers questions about a PDF and cites the source chunk, document and page" /></a>
+  <a href="https://sidharajyadav.github.io/"><img src="./assets/project-mr-prompt.svg" width="49%" alt="MR Prompt Extension: browser extension that turns rough ideas into structured AI prompts" /></a>
+  <a href="https://sidharajyadav.github.io/"><img src="./assets/project-ai-chatbot.svg" width="49%" alt="AI Chatbot + Automation: knowledge-base chatbot and n8n workflows" /></a>
+  <a href="https://sidharajyadav.github.io/"><img src="./assets/project-wellcarehub.svg" width="49%" alt="WellCareHub: healthcare management system" /></a>
+  <a href="https://artis.in"><img src="./assets/project-shopify.svg" width="49%" alt="Shopify Storefronts: artis.in and supergeneral.com" /></a>
+  <a href="https://sidharajyadav.github.io/"><img src="./assets/project-portfolio.svg" width="49%" alt="Personal Portfolio" /></a>
 </p>
 
 <img src="./assets/title-credentials.svg" width="100%" alt="06 / Certifications" />
